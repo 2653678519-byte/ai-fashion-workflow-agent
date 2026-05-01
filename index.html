@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Fashion Workflow Demo</title>
+</head>
+<body style="text-align:center;padding:40px;font-family:Arial;">
+
+<h1>👗 AI Fashion Workflow Agent</h1>
+<p>Upload product image and generate fashion scene</p>
+
+<input type="file"><br><br>
+<button onclick="run()">Generate</button>
+
+<p id="status"></p>
+
+<script>
+function run(){
+  document.getElementById("status").innerText="Analyzing...";
+  setTimeout(()=>{
+    document.getElementById("status").innerText="Generating scene...";
+  },1000);
+  setTimeout(()=>{
+    document.getElementById("status").innerText="Refining details...";
+  },2000);
+  setTimeout(()=>{
+    document.getElementById("status").innerText="Done ✅";
+  },3000);
+}
+</script>
+
+</body>
+</html>
